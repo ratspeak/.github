@@ -29,19 +29,42 @@ Software, hardware, knowledge, and community are our focus points. Privacy and f
 
 <div align="center">
 
-# [Ratspeak Client](https://github.com/ratspeak/ratspeak)
-
-[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNDQ5TDkuNzUgMi4xdjkuNDUxSDBtMTAuOTQ5LTkuNjAyTDI0IDB2MTEuNEgxMC45NDlNMCAxMi42aDkuNzV2OS40NTFMMCAyMC42OTlNMTAuOTQ5IDEyLjZIMjRWMjRsLTEyLjktMS44MDEiLz48L3N2Zz4=)](https://github.com/ratspeak/Ratspeak)
-[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ratspeak/Ratspeak)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/ratspeak/Ratspeak)
-[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ratspeak/Ratspeak)
-[![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://testflight.apple.com/join/AzzW4Jg6)
-
-<br>
-
-<sub>— BUILT ON —</sub>
-
 <table align="center">
+<tr>
+<td colspan="3" width="660" align="center">
+
+### [Ratspeak: Messenger](https://github.com/ratspeak/Ratspeak)
+<sub>Messages, calls, channels, and games</sub>
+
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNDQ5TDkuNzUgMi4xdjkuNDUxSDBtMTAuOTQ5LTkuNjAyTDI0IDB2MTEuNEgxMC45NDlNMCAxMi42aDkuNzV2OS40NTFMMCAyMC42OTlNMTAuOTQ5IDEyLjZIMjRWMjRsLTEyLjktMS44MDEiLz48L3N2Zz4=)](https://github.com/ratspeak/Ratspeak/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ratspeak/Ratspeak/releases/latest)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/ratspeak/Ratspeak/releases/latest)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ratspeak/Ratspeak/releases/latest)
+[![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ratspeak.org/download.html#mobile)
+<!-- Store links, once live: Android https://play.google.com/store/apps/details?id=org.ratspeak.android · iOS https://apps.apple.com/app/id<Ratspeak App Store ID> -->
+
+</td>
+</tr>
+<tr>
+<td colspan="3" width="660" align="center">
+
+<sub>— RUNS ON —</sub>
+
+### [Ratspeak Core](https://github.com/ratspeak/ratspeak-core)
+<sub>Your network, identities, and hosting, for Ratspeak and other apps</sub>
+
+[![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0wIDMuNDQ5TDkuNzUgMi4xdjkuNDUxSDBtMTAuOTQ5LTkuNjAyTDI0IDB2MTEuNEgxMC45NDlNMCAxMi42aDkuNzV2OS40NTFMMCAyMC42OTlNMTAuOTQ5IDEyLjZIMjRWMjRsLTEyLjktMS44MDEiLz48L3N2Zz4=)](https://github.com/ratspeak/ratspeak-core/releases/latest)
+[![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/ratspeak/ratspeak-core/releases/latest)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://github.com/ratspeak/ratspeak-core/releases/latest)
+[![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ratspeak/ratspeak-core/releases/latest)
+[![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)](https://ratspeak.org/download.html#mobile)
+<!-- Store links, once live: Android https://play.google.com/store/apps/details?id=org.ratspeak.core · iOS https://apps.apple.com/app/id<Ratspeak Core App Store ID> -->
+
+</td>
+</tr>
+<tr>
+<td colspan="3" align="center"><sub>— BUILT ON —</sub></td>
+</tr>
 <tr>
 <td width="220" valign="top" align="center">
 
@@ -162,8 +185,6 @@ Software, hardware, knowledge, and community are our focus points. Privacy and f
 </table>
 
 </div>
-
-The earlier [rsDeck](https://github.com/ratspeak/rsDeck), [rsPager](https://github.com/ratspeak/rsPager), [rsCardputer](https://github.com/ratspeak/rsCardputer) and [microReticulum fork](https://github.com/ratspeak/microReticulum) remain available as legacy references. Current handheld firmware is maintained in [ratspeak-handheld](https://github.com/ratspeak/ratspeak-handheld).
 
 <br>
 
